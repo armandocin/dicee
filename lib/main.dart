@@ -41,6 +41,15 @@ class _DicePageState extends State<DicePage> {
     });
   }
 
+  Expanded buildDice(int diceNumber) {
+    return Expanded(
+      child: TextButton(
+        onPressed: rollDice,
+        child: Image.asset('assets/images/dice$diceNumber.png'),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -62,18 +71,8 @@ class _DicePageState extends State<DicePage> {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
-              Expanded(
-                child: TextButton(
-                  onPressed: rollDice,
-                  child: Image.asset('assets/images/dice$leftDiceNumber.png'),
-                ),
-              ),
-              Expanded(
-                child: TextButton(
-                  onPressed: rollDice,
-                  child: Image.asset('assets/images/dice$rightDiceNumber.png'),
-                ),
-              ),
+              buildDice(leftDiceNumber),
+              buildDice(rightDiceNumber),
             ],
           ),
         ),
