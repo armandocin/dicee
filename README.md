@@ -2,6 +2,10 @@
 
 Rolling Dice
 
+A simple app that simulates rolling dice. 
+
+This application is a practical exercise from the Udemy course **[The Complete Flutter Development Bootcamp with Dart](https://www.udemy.com/course/flutter-bootcamp-with-dart/)**
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
